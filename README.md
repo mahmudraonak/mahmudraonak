@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Md Mahmud Hasan 👋
 
-<!--
-**mahmudraonak/mahmudraonak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Power BI | Python | R | Web Scraping**
+*Turning data into decisions.*
 
-Here are some ideas to get you started:
+I have an MSc in Data Analytics for Business & Economics (HSE University) and 5+ years of work experience in IT procurement and technical support. I like taking messy business data and turning it into clear dashboards, reports and models that help people decide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools I use
+- **Python:** pandas, NumPy, scikit-learn, Matplotlib
+- **R** for statistics and econometrics
+- **Power BI** dashboards and reports, Excel
+- **Web scraping** with Python
+- **Gephi** and R for social network analysis, NLP basics
+- A/B testing and marketing mix modeling
+
+### 📂 Projects
+| Project | What it shows |
+|---|---|
+| Marketing Analytics with Python | A/B testing, marketing mix modeling, attribution on 590K records, sentiment analysis |
+| Wikipedia Network of Sociologists | Web scraping (120 pages), social network analysis in Python, R and Gephi |
+| [Predicting Dengue Cases in Dhaka](https://github.com/mahmudraonak/dengue-prediction-dhaka) | Python, pandas, scikit-learn, logistic regression |
+| Superstore Sales Dashboard *(coming soon)* | Power BI, KPIs, data cleaning |
+| Sales Data Analysis *(coming soon)* | Python, pandas, charts and insights |
+| Book Data Web Scraper *(coming soon)* | Python, web scraping, CSV output |
+
+### 🌱 Currently learning
+SQL
+
+### 📫 Contact
+- Email: mahmudraonak@gmail.com
+- LinkedIn: [linkedin.com/in/mahmud-hasan-3010](https://www.linkedin.com/in/mahmud-hasan-3010)
+- Open to **remote data analyst** roles and freelance projects.
