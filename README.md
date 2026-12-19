@@ -19,7 +19,7 @@ I have an MSc in Data Analytics for Business & Economics (HSE University) and 5+
 | [Marketing Analytics with Python](https://github.com/mahmudraonak/marketing-analytics-python) | A/B testing, marketing mix modeling, attribution on 590K records, sentiment analysis |
 | Wikipedia Network of Sociologists | Web scraping (120 pages), social network analysis in Python, R and Gephi |
 | [Predicting Dengue Cases in Dhaka](https://github.com/mahmudraonak/dengue-prediction-dhaka) | Python, pandas, scikit-learn, logistic regression |
-| Superstore Sales Dashboard *(coming soon)* | Power BI, KPIs, data cleaning |
+| [Superstore Sales Dashboard](https://github.com/mahmudraonak/superstore-powerbi-dashboard) | Power BI, Power Query, DAX, KPI dashboard |
 | Sales Data Analysis *(coming soon)* | Python, pandas, charts and insights |
 | Book Data Web Scraper *(coming soon)* | Python, web scraping, CSV output |
 
